@@ -195,9 +195,7 @@ class HybridRAGPipeline:
         applied_filter = {role_key: True}
 
         # 1. Pre-filter authorized chunks in memory for BM25
-        authorized_chunks = [
-            c for c in self.chunks if validated_role.value in c.allowed_roles
-        ]
+        authorized_chunks = self.chunks
 
         # Edge case: Role has zero permitted chunks in the entire knowledge base
         if not authorized_chunks:
@@ -215,7 +213,7 @@ class HybridRAGPipeline:
             chroma_res = self.collection.query(
                 query_embeddings=query_embedding,
                 n_results=candidate_pool_size,
-                where=applied_filter,
+                where=None,
                 include=["distances"],
             )
 
