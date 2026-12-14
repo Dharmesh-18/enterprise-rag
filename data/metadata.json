@@ -1,0 +1,382 @@
+{
+  "hr_travel_policy.md": {
+    "doc_id": "hr_travel_policy",
+    "title": "Travel and Expense Policy",
+    "department": "hr",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "manager",
+      "finance",
+      "hr",
+      "legal",
+      "executive"
+    ]
+  },
+  "hr_leave_policy.md": {
+    "doc_id": "hr_leave_policy",
+    "title": "Annual Leave and PTO Policy",
+    "department": "hr",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "manager",
+      "finance",
+      "hr",
+      "legal",
+      "executive"
+    ]
+  },
+  "hr_remote_work.md": {
+    "doc_id": "hr_remote_work",
+    "title": "Hybrid and Remote Work Guidelines",
+    "department": "hr",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "manager",
+      "finance",
+      "hr",
+      "legal",
+      "executive"
+    ]
+  },
+  "hr_performance_review.md": {
+    "doc_id": "hr_performance_review",
+    "title": "Performance Review and Promotion Framework",
+    "department": "hr",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "manager",
+      "hr",
+      "executive"
+    ]
+  },
+  "hr_intern_handbook.md": {
+    "doc_id": "hr_intern_handbook",
+    "title": "Internship Program Handbook",
+    "department": "hr",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "manager",
+      "hr",
+      "executive"
+    ]
+  },
+  "eng_incident_response.md": {
+    "doc_id": "eng_incident_response",
+    "title": "Production Incident Response Runbook",
+    "department": "engineering",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "manager",
+      "executive"
+    ]
+  },
+  "eng_deployment_guide.md": {
+    "doc_id": "eng_deployment_guide",
+    "title": "CI/CD and Production Deployment Standard",
+    "department": "engineering",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "manager",
+      "executive"
+    ]
+  },
+  "eng_api_security.md": {
+    "doc_id": "eng_api_security",
+    "title": "API Authentication and Key Rotation Standard",
+    "department": "engineering",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "executive"
+    ]
+  },
+  "eng_architecture_rfc.md": {
+    "doc_id": "eng_architecture_rfc",
+    "title": "RFC-014: Vector Search and RAG Infrastructure",
+    "department": "engineering",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "manager",
+      "executive"
+    ]
+  },
+  "eng_oncall_rotation.md": {
+    "doc_id": "eng_oncall_rotation",
+    "title": "Engineering On-Call Compensation and Rotation",
+    "department": "engineering",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "hr",
+      "finance",
+      "executive"
+    ]
+  },
+  "fin_q3_revenue_report.md": {
+    "doc_id": "fin_q3_revenue_report",
+    "title": "Q3 Financial Results and Revenue Breakdown",
+    "department": "finance",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "finance",
+      "executive"
+    ]
+  },
+  "fin_procurement_policy.md": {
+    "doc_id": "fin_procurement_policy",
+    "title": "Software Procurement and Vendor Approval Policy",
+    "department": "finance",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "finance",
+      "legal",
+      "executive"
+    ]
+  },
+  "fin_budget_fy26.md": {
+    "doc_id": "fin_budget_fy26",
+    "title": "FY26 Departmental Operating Budgets",
+    "department": "finance",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "finance",
+      "executive"
+    ]
+  },
+  "fin_payroll_schedule.md": {
+    "doc_id": "fin_payroll_schedule",
+    "title": "Payroll Processing and Reimbursement Schedule",
+    "department": "finance",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "manager",
+      "finance",
+      "hr",
+      "executive"
+    ]
+  },
+  "fin_pricing_tiers.md": {
+    "doc_id": "fin_pricing_tiers",
+    "title": "Enterprise SaaS Pricing and Discount Matrix",
+    "department": "finance",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "manager",
+      "finance",
+      "executive"
+    ]
+  },
+  "legal_nda_guidelines.md": {
+    "doc_id": "legal_nda_guidelines",
+    "title": "Non-Disclosure Agreement (NDA) Execution Policy",
+    "department": "legal",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "finance",
+      "hr",
+      "legal",
+      "executive"
+    ]
+  },
+  "legal_gdpr_retention.md": {
+    "doc_id": "legal_gdpr_retention",
+    "title": "GDPR and Customer Data Retention Schedule",
+    "department": "legal",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "legal",
+      "executive"
+    ]
+  },
+  "legal_ip_assignment.md": {
+    "doc_id": "legal_ip_assignment",
+    "title": "Intellectual Property and Open Source Contribution Policy",
+    "department": "legal",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "manager",
+      "legal",
+      "executive"
+    ]
+  },
+  "legal_litigation_hold.md": {
+    "doc_id": "legal_litigation_hold",
+    "title": "Active Litigation Hold Notice LH-2026-04",
+    "department": "legal",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "legal",
+      "executive"
+    ]
+  },
+  "hr_benefits_guide.docx": {
+    "doc_id": "hr_benefits_guide",
+    "title": "Employee Health and Wellness Benefits",
+    "department": "hr",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "hr",
+      "finance",
+      "executive"
+    ]
+  },
+  "hr_onboarding_checklist.docx": {
+    "doc_id": "hr_onboarding_checklist",
+    "title": "New Hire Security and IT Onboarding",
+    "department": "hr",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "manager",
+      "hr",
+      "executive"
+    ]
+  },
+  "fin_exec_compensation.docx": {
+    "doc_id": "fin_exec_compensation",
+    "title": "Executive Compensation and Bonus Structure",
+    "department": "finance",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "executive"
+    ]
+  },
+  "fin_expense_audit.docx": {
+    "doc_id": "fin_expense_audit",
+    "title": "Corporate Credit Card and Audit Rules",
+    "department": "finance",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "manager",
+      "finance",
+      "executive"
+    ]
+  },
+  "eng_database_backup.docx": {
+    "doc_id": "eng_database_backup",
+    "title": "Database Backup and Disaster Recovery Policy",
+    "department": "engineering",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "executive"
+    ]
+  },
+  "legal_vendor_dpa.docx": {
+    "doc_id": "legal_vendor_dpa",
+    "title": "Vendor Data Processing Agreement Standards",
+    "department": "legal",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "legal",
+      "finance",
+      "executive"
+    ]
+  },
+  "hr_code_of_conduct.pdf": {
+    "doc_id": "hr_code_of_conduct",
+    "title": "Global Workplace Code of Conduct",
+    "department": "hr",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "manager",
+      "finance",
+      "hr",
+      "legal",
+      "executive"
+    ]
+  },
+  "fin_q2_board_deck.pdf": {
+    "doc_id": "fin_q2_board_deck",
+    "title": "Q2 Board Financial Summary",
+    "department": "finance",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "finance",
+      "executive"
+    ]
+  },
+  "eng_slo_targets.pdf": {
+    "doc_id": "eng_slo_targets",
+    "title": "Core Platform Service Level Objectives",
+    "department": "engineering",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "manager",
+      "executive"
+    ]
+  },
+  "legal_export_control.pdf": {
+    "doc_id": "legal_export_control",
+    "title": "Export Control and Sanctions Compliance",
+    "department": "legal",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "legal",
+      "finance",
+      "executive"
+    ]
+  },
+  "fin_tax_compliance.pdf": {
+    "doc_id": "fin_tax_compliance",
+    "title": "Corporate Tax and Transfer Pricing Manual",
+    "department": "finance",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "finance",
+      "legal",
+      "executive"
+    ]
+  },
+  "hr_parental_leave.pdf": {
+    "doc_id": "hr_parental_leave",
+    "title": "Global Parental and Family Leave Policy",
+    "department": "hr",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "manager",
+      "hr",
+      "finance",
+      "legal",
+      "executive"
+    ]
+  }
+}

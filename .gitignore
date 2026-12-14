@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+chroma_store/
+chroma_store_exp/
+traces/
+.ipynb_checkpoints/
+EOF

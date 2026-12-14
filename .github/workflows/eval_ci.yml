@@ -1,0 +1,46 @@
+name: RAG Quality & Security Evals
+
+on:
+  pull_request:
+    branches: [ main, master ]
+  push:
+    branches: [ main, master ]
+
+jobs:
+  run-rag-evals:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Generate dataset and ingest into vector + BM25 index
+        run: |
+          python scripts/generate_dataset.py
+          python -c "from src.rag_pipeline import HybridRAGPipeline; p = HybridRAGPipeline(); print('Indexed chunks:', p.ingest_directory())"
+
+      - name: Run Eval Suite & Enforce Quality Gates
+        env:
+          COHERE_API_KEY: ${{ secrets.COHERE_API_KEY }}
+        run: |
+          python evals/run_evals.py
+
+      - name: Upload Evaluation Report & Traces
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rag-eval-report
+          path: |
+            evals/eval_report.json
+            traces/

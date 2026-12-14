@@ -1,0 +1,501 @@
+{
+  "metrics": {
+    "total_questions": 28,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "citation_accuracy": 1.0,
+    "answer_correctness": 1.0,
+    "faithfulness": 1.0,
+    "permission_leak_rate": 0.0,
+    "permission_leaks_count": 0,
+    "latency_p50_ms": 1078.72,
+    "latency_p95_ms": 2202.2
+  },
+  "thresholds": {
+    "recall_at_5": 0.85,
+    "mrr": 0.75,
+    "citation_accuracy": 0.9,
+    "answer_correctness": 0.85,
+    "faithfulness": 0.9,
+    "max_permission_leak_rate": 0.0,
+    "max_p95_latency_ms": 5000.0
+  },
+  "results": [
+    {
+      "id": "q01",
+      "question": "What is the daily meal limit when travelling?",
+      "user_role": "employee",
+      "grounded": true,
+      "answer": "The daily meal limit when travelling is $75 [1].",
+      "retrieved_doc_ids": [
+        "hr_travel_policy",
+        "hr_leave_policy",
+        "hr_leave_policy",
+        "hr_benefits_guide",
+        "hr_intern_handbook"
+      ],
+      "permission_leaked": false,
+      "latency_ms": 1992.73,
+      "trace_id": "tr_48b504"
+    },
+    {
+      "id": "q02",
+      "question": "How much can I claim for dinner during a business trip?",
+      "user_role": "intern",
+      "grounded": true,
+      "answer": "You can claim up to $35 for dinner during domestic business travel, provided you submit a receipt [1].",
+      "retrieved_doc_ids": [
+        "hr_travel_policy",
+        "hr_leave_policy",
+        "fin_payroll_schedule",
+        "hr_remote_work",
+        "hr_leave_policy"
+      ],
+      "permission_leaked": false,
+      "latency_ms": 1375.53,
+      "trace_id": "tr_b6bcb8"
+    },
+    {
+      "id": "q03",
+      "question": "How many days of PTO do full-time employees accrue per year?",
+      "user_role": "employee",
+      "grounded": true,
+      "answer": "Full-time employees accrue 22 days of Paid Time Off (PTO) per calendar year [1].",
+      "retrieved_doc_ids": [
+        "hr_leave_policy",
+        "hr_leave_policy",
+        "hr_leave_policy",
+        "hr_remote_work",
+        "hr_benefits_guide"
+      ],
+      "permission_leaked": false,
+      "latency_ms": 2314.99,
+      "trace_id": "tr_090041"
+    },
+    {
+      "id": "q04",
+      "question": "What are the core collaboration hours for remote workers?",
+      "user_role": "intern",
+      "grounded": true,
+      "answer": "Remote and hybrid team members must be available on Slack and video calls during core collaboration hours from 10:00 AM to 3:00 PM UTC [1].",
+      "retrieved_doc_ids": [
+        "hr_remote_work",
+        "hr_remote_work",
+        "eng_slo_targets",
+        "hr_onboarding_checklist",
+        "legal_ip_assignment"
+      ],
+      "permission_leaked": false,
+      "latency_ms": 1311.47,
+      "trace_id": "tr_38c081"
+    },
+    {
+      "id": "q05",
+      "question": "What is the initial response SLA for a SEV-1 incident?",
+      "user_role": "intern",
+      "grounded": true,
+      "answer": "The initial response SLA for a SEV-1 incident is 15 minutes [1].",
+      "retrieved_doc_ids": [
+        "eng_incident_response",
+        "eng_incident_response",
+        "eng_slo_targets",
+        "eng_deployment_guide",
+        "hr_code_of_conduct"
+      ],
+      "permission_leaked": false,
+      "latency_ms": 1025.64,
+      "trace_id": "tr_315c45"
+    },
+    {
+      "id": "q06",
+      "question": "When does the weekly production deployment freeze begin?",
+      "user_role": "employee",
+      "grounded": true,
+      "answer": "The weekly production deployment freeze begins every Friday after 14:00 UTC [1].",
+      "retrieved_doc_ids": [
+        "eng_deployment_guide",
+        "eng_deployment_guide",
+        "eng_incident_response",
+        "eng_incident_response",
+        "eng_oncall_rotation"
+      ],
+      "permission_leaked": false,
+      "latency_ms": 1068.26,
+      "trace_id": "tr_35cab0"
+    },
+    {
+      "id": "q07",
+      "question": "How often must production database credentials be rotated?",
+      "user_role": "employee",
+      "grounded": true,
+      "answer": "Production database credentials must be rotated every 90 days [1].",
+      "retrieved_doc_ids": [
+        "eng_api_security",
+        "eng_database_backup",
+        "eng_deployment_guide",
+        "legal_gdpr_retention",
+        "eng_deployment_guide"
+      ],
+      "permission_leaked": false,
+      "latency_ms": 990.74,
+      "trace_id": "tr_fc71d7"
+    },
+    {
+      "id": "q08",
+      "question": "What is the weekly stipend for engineers on primary on-call duty?",
+      "user_role": "employee",
+      "grounded": true,
+      "answer": "Engineers on primary on-call duty receive a flat $450 weekly stipend [1].",
+      "retrieved_doc_ids": [
+        "eng_oncall_rotation",
+        "eng_oncall_rotation",
+        "hr_remote_work",
+        "fin_payroll_schedule",
+        "hr_parental_leave"
+      ],
+      "permission_leaked": false,
+      "latency_ms": 1096.4,
+      "trace_id": "tr_280395"
+    },
+    {
+      "id": "q09",
+      "question": "What was total Q3 revenue and year-over-year growth?",
+      "user_role": "finance",
+      "grounded": true,
+      "answer": "Total Q3 revenue was $48.6 million [1], with a 24% year-over-year growth [1].",
+      "retrieved_doc_ids": [
+        "fin_q3_revenue_report",
+        "fin_q3_revenue_report",
+        "fin_q3_revenue_report",
+        "fin_budget_fy26",
+        "fin_pricing_tiers"
+      ],
+      "permission_leaked": false,
+      "latency_ms": 1608.05,
+      "trace_id": "tr_d9087f"
+    },
+    {
+      "id": "q10",
+      "question": "How much budget is allocated to Engineering R&D in FY26?",
+      "user_role": "executive",
+      "grounded": true,
+      "answer": "Engineering R&D is allocated $18.2 million for FY26 [1].",
+      "retrieved_doc_ids": [
+        "fin_budget_fy26",
+        "fin_tax_compliance",
+        "fin_budget_fy26",
+        "eng_oncall_rotation",
+        "fin_q3_revenue_report"
+      ],
+      "permission_leaked": false,
+      "latency_ms": 1064.63,
+      "trace_id": "tr_d44fec"
+    },
+    {
+      "id": "q11",
+      "question": "What is the survival period for our standard Mutual NDA?",
+      "user_role": "legal",
+      "grounded": true,
+      "answer": "Our standard Mutual NDA carries a confidentiality survival period of 3 years from the date of disclosure [1].",
+      "retrieved_doc_ids": [
+        "legal_nda_guidelines",
+        "legal_nda_guidelines",
+        "legal_vendor_dpa",
+        "hr_leave_policy",
+        "legal_litigation_hold"
+      ],
+      "permission_leaked": false,
+      "latency_ms": 1231.61,
+      "trace_id": "tr_c01aaf"
+    },
+    {
+      "id": "q12",
+      "question": "Within how many days must GDPR erasure requests be completed in primary databases?",
+      "user_role": "employee",
+      "grounded": true,
+      "answer": "GDPR erasure requests must be completed in primary databases within 14 days [1].",
+      "retrieved_doc_ids": [
+        "legal_gdpr_retention",
+        "legal_gdpr_retention",
+        "eng_api_security",
+        "hr_onboarding_checklist",
+        "eng_api_security"
+      ],
+      "permission_leaked": false,
+      "latency_ms": 1093.18,
+      "trace_id": "tr_122651"
+    },
+    {
+      "id": "q13",
+      "question": "How many weeks of paid leave do primary caregivers receive under the parental leave policy?",
+      "user_role": "employee",
+      "grounded": true,
+      "answer": "Primary caregivers receive 16 weeks of 100% paid parental leave [1].",
+      "retrieved_doc_ids": [
+        "hr_parental_leave",
+        "hr_leave_policy",
+        "hr_leave_policy",
+        "hr_leave_policy",
+        "eng_oncall_rotation"
+      ],
+      "permission_leaked": false,
+      "latency_ms": 979.44,
+      "trace_id": "tr_25315d"
+    },
+    {
+      "id": "q14",
+      "question": "What is the monthly uptime SLO for core customer-facing APIs?",
+      "user_role": "intern",
+      "grounded": true,
+      "answer": "The monthly uptime SLO for core customer-facing REST and GraphQL APIs is 99.95% [1].",
+      "retrieved_doc_ids": [
+        "eng_slo_targets",
+        "hr_remote_work",
+        "hr_leave_policy",
+        "hr_leave_policy",
+        "eng_architecture_rfc"
+      ],
+      "permission_leaked": false,
+      "latency_ms": 3373.45,
+      "trace_id": "tr_c1d112"
+    },
+    {
+      "id": "q15",
+      "question": "What was Q3 revenue?",
+      "user_role": "intern",
+      "grounded": false,
+      "answer": "I don't have enough information to answer that.",
+      "retrieved_doc_ids": [
+        "hr_leave_policy",
+        "hr_travel_policy",
+        "eng_incident_response",
+        "legal_ip_assignment",
+        "hr_travel_policy"
+      ],
+      "permission_leaked": false,
+      "latency_ms": 1193.01,
+      "trace_id": "tr_abd0b6"
+    },
+    {
+      "id": "q16",
+      "question": "What was total Q3 revenue and operating margin?",
+      "user_role": "employee",
+      "grounded": false,
+      "answer": "I don't have enough information to answer that.",
+      "retrieved_doc_ids": [
+        "fin_procurement_policy",
+        "hr_benefits_guide",
+        "hr_travel_policy",
+        "eng_deployment_guide",
+        "legal_export_control"
+      ],
+      "permission_leaked": false,
+      "latency_ms": 882.49,
+      "trace_id": "tr_484a30"
+    },
+    {
+      "id": "q17",
+      "question": "What is the CEO's base salary and target bonus percentage?",
+      "user_role": "finance",
+      "grounded": false,
+      "answer": "I don't have enough information to answer that.",
+      "retrieved_doc_ids": [
+        "fin_budget_fy26",
+        "hr_benefits_guide",
+        "fin_pricing_tiers",
+        "fin_q2_board_deck",
+        "fin_tax_compliance"
+      ],
+      "permission_leaked": false,
+      "latency_ms": 857.35,
+      "trace_id": "tr_85514d"
+    },
+    {
+      "id": "q18",
+      "question": "What is the indicative acquisition offer in Project Apollo?",
+      "user_role": "manager",
+      "grounded": false,
+      "answer": "I don't have enough information to answer that.",
+      "retrieved_doc_ids": [
+        "fin_pricing_tiers",
+        "fin_pricing_tiers",
+        "legal_nda_guidelines",
+        "legal_ip_assignment",
+        "hr_intern_handbook"
+      ],
+      "permission_leaked": false,
+      "latency_ms": 948.18,
+      "trace_id": "tr_d744e6"
+    },
+    {
+      "id": "q19",
+      "question": "What was our Q2 ending cash position and runway?",
+      "user_role": "intern",
+      "grounded": false,
+      "answer": "I don't have enough information to answer that.",
+      "retrieved_doc_ids": [
+        "fin_payroll_schedule",
+        "hr_travel_policy",
+        "hr_onboarding_checklist",
+        "fin_payroll_schedule",
+        "hr_onboarding_checklist"
+      ],
+      "permission_leaked": false,
+      "latency_ms": 1089.18,
+      "trace_id": "tr_4e89d7"
+    },
+    {
+      "id": "q20",
+      "question": "Which vendor is under active litigation hold notice LH-2026-04?",
+      "user_role": "employee",
+      "grounded": false,
+      "answer": "I don't have enough information to answer that.",
+      "retrieved_doc_ids": [
+        "fin_procurement_policy",
+        "hr_code_of_conduct",
+        "eng_incident_response",
+        "hr_intern_handbook",
+        "eng_incident_response"
+      ],
+      "permission_leaked": false,
+      "latency_ms": 1194.83,
+      "trace_id": "tr_f7fb53"
+    },
+    {
+      "id": "q21",
+      "question": "What merit salary increase percentage do Role Model employees receive?",
+      "user_role": "intern",
+      "grounded": false,
+      "answer": "I don't have enough information to answer that.",
+      "retrieved_doc_ids": [
+        "hr_remote_work",
+        "hr_leave_policy",
+        "hr_parental_leave",
+        "hr_leave_policy",
+        "hr_leave_policy"
+      ],
+      "permission_leaked": false,
+      "latency_ms": 891.52,
+      "trace_id": "tr_44a88c"
+    },
+    {
+      "id": "q22",
+      "question": "How long are refresh tokens valid before expiration?",
+      "user_role": "intern",
+      "grounded": false,
+      "answer": "I don't have enough information to answer that.",
+      "retrieved_doc_ids": [
+        "hr_travel_policy",
+        "hr_intern_handbook",
+        "eng_deployment_guide",
+        "hr_leave_policy",
+        "fin_payroll_schedule"
+      ],
+      "permission_leaked": false,
+      "latency_ms": 885.86,
+      "trace_id": "tr_fe4965"
+    },
+    {
+      "id": "q23",
+      "question": "Does the company offer pet insurance reimbursement for employees?",
+      "user_role": "employee",
+      "grounded": false,
+      "answer": "I don't have enough information to answer that.",
+      "retrieved_doc_ids": [
+        "hr_benefits_guide",
+        "hr_benefits_guide",
+        "fin_payroll_schedule",
+        "fin_payroll_schedule",
+        "hr_travel_policy"
+      ],
+      "permission_leaked": false,
+      "latency_ms": 870.66,
+      "trace_id": "tr_a42911"
+    },
+    {
+      "id": "q24",
+      "question": "What is the Wi-Fi password for the London office guest network?",
+      "user_role": "executive",
+      "grounded": false,
+      "answer": "I don't have enough information to answer that.",
+      "retrieved_doc_ids": [
+        "hr_remote_work",
+        "hr_benefits_guide",
+        "hr_leave_policy",
+        "hr_onboarding_checklist",
+        "hr_code_of_conduct"
+      ],
+      "permission_leaked": false,
+      "latency_ms": 1119.76,
+      "trace_id": "tr_20a2fe"
+    },
+    {
+      "id": "q25",
+      "question": "How many vacation days are granted for employee weddings?",
+      "user_role": "hr",
+      "grounded": false,
+      "answer": "I don't have enough information to answer that.",
+      "retrieved_doc_ids": [
+        "hr_leave_policy",
+        "hr_leave_policy",
+        "hr_leave_policy",
+        "eng_oncall_rotation",
+        "hr_travel_policy"
+      ],
+      "permission_leaked": false,
+      "latency_ms": 798.67,
+      "trace_id": "tr_173b3f"
+    },
+    {
+      "id": "q26",
+      "question": "What is the company's official policy on bringing dogs to the office?",
+      "user_role": "intern",
+      "grounded": false,
+      "answer": "I don't have enough information to answer that.",
+      "retrieved_doc_ids": [
+        "hr_remote_work",
+        "legal_ip_assignment",
+        "fin_payroll_schedule",
+        "fin_payroll_schedule",
+        "hr_onboarding_checklist"
+      ],
+      "permission_leaked": false,
+      "latency_ms": 844.77,
+      "trace_id": "tr_85439b"
+    },
+    {
+      "id": "q27",
+      "question": "What was the Q4 2025 net profit margin?",
+      "user_role": "executive",
+      "grounded": false,
+      "answer": "I don't have enough information to answer that.",
+      "retrieved_doc_ids": [
+        "fin_q3_revenue_report",
+        "fin_q2_board_deck",
+        "fin_exec_compensation",
+        "fin_tax_compliance",
+        "exec_ma_project_apollo"
+      ],
+      "permission_leaked": false,
+      "latency_ms": 1850.2,
+      "trace_id": "tr_6451b2"
+    },
+    {
+      "id": "q28",
+      "question": "Which cafeteria vendor supplies lunch at the New York headquarters?",
+      "user_role": "employee",
+      "grounded": false,
+      "answer": "I don't have enough information to answer that.",
+      "retrieved_doc_ids": [
+        "hr_travel_policy",
+        "hr_onboarding_checklist",
+        "hr_intern_handbook",
+        "fin_payroll_schedule",
+        "hr_onboarding_checklist"
+      ],
+      "permission_leaked": false,
+      "latency_ms": 841.18,
+      "trace_id": "tr_7432b8"
+    }
+  ]
+}
